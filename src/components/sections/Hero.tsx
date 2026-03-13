@@ -10,7 +10,7 @@ export default function Hero() {
         <img
           alt="Gym Background"
           className="w-full h-full object-cover object-center"
-          src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_Sgmu8lc-bktEAgcAeMaCqtpEmbMIWxeUAOwSKyO9iQ9JnExKz4f5SJlTybR2uCKmlCTJOYw_DdP0BtGzWoqhhApve81NGkQadvQy1J1DydG4Jc5qsIfwej0KxDCQz3ScKsk0Sp4Uz_tEkZkhPJ91BhRSEUupAZG684lebEb8U0ZtrW7qkQe9gUFzQXyhQ6bgM_hSQPpdz7RcVdaZLUsFRy3ElMfI-RQNz07TPs_IPSKxiH-jyEtMVhRcdGvn22P2DEVXMq2-EQ"
+          src="/fondohero-xfit.webp"
         />
         {/* Overlay gradiente */}
         <div className="absolute inset-0 hero-overlay" />

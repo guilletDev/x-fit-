@@ -172,7 +172,7 @@ export default function ContactLocation() {
             </div>
             <iframe
               src={MAP_IMAGE_URL}
-              className="w-full h-full border-0 grayscale contrast-125"
+              className="w-full h-full border-0 pointer-events-none"
               title="Ubicación X-Fit Gym"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
