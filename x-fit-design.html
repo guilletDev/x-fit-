@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>X-Fit | Entrená más fuerte</title>
+<!-- Google Fonts: Space Grotesk -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#0B0B0B',
+              dark: '#121212',
+              red: '#E10600',
+              accent: '#E10600',
+            }
+          },
+          fontFamily: {
+            sans: ['Space Grotesk', 'sans-serif'],
+          },
+          borderRadius: {
+            'custom': '4px',
+          }
+        }
+      }
+    }
+  </script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              black: '#0B0B0B',
+              dark: '#121212',
+              red: '#E10600',
+              accent: '#E10600',
+            }
+          },
+          fontFamily: {
+            sans: ['Space Grotesk', 'sans-serif'],
+          },
+          borderRadius: {
+            'custom': '4px',
+          }
+        }
+      }
+    }
+  </script>
+<style data-purpose="custom-effects">
+    .red-glow {
+      box-shadow: 0 0 25px rgba(225, 6, 0, 0.4);
+    }
+    .red-glow-hover:hover {
+      box-shadow: 0 0 35px rgba(225, 6, 0, 0.6);
+      transform: scale(1.02);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .text-gradient {
+      background: linear-gradient(180deg, #FFFFFF 30%, #E10600 150%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-overlay {
+      background: linear-gradient(180deg, rgba(11, 11, 11, 0.4) 0%, #0B0B0B 100%);
+    }
+    .card-hover:hover {
+      transform: translateY(-8px);
+      border-color: #E10600;
+      background-color: rgba(30, 30, 30, 0.8);
+    }
+  </style>
+</head>
+<body class="bg-brand-black text-white font-sans antialiased">
+<!-- BEGIN: Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-brand-black/90 backdrop-blur-md border-b border-white/5" data-purpose="main-nav">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<div class="flex items-center">
+<span class="text-3xl font-bold tracking-tighter italic"><span class="text-brand-red">X</span>-FIT</span>
+</div>
+<div class="hidden md:block">
+<div class="ml-10 flex items-baseline space-x-8 uppercase text-xs font-bold tracking-widest">
+<a class="hover:text-brand-red transition-colors" href="#inicio">Inicio</a>
+<a class="hover:text-brand-red transition-colors" href="#servicios">Servicios</a>
+<a class="hover:text-brand-red transition-colors" href="#entrenadores">Staff</a>
+<a class="hover:text-brand-red transition-colors" href="#planes">Planes</a>
+<a class="hover:text-brand-red transition-colors" href="#ubicacion">Contacto</a>
+</div>
+</div>
+<div>
+<a class="bg-brand-red px-6 py-2 rounded-custom font-bold text-sm red-glow hover:bg-red-700 transition-all uppercase" href="#">Inscribite</a>
+</div>
+</div>
+</div>
+</nav>
+<!-- END: Navigation -->
+<!-- BEGIN: Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden" data-purpose="hero" id="inicio">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<img alt="Gym Background" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_Sgmu8lc-bktEAgcAeMaCqtpEmbMIWxeUAOwSKyO9iQ9JnExKz4f5SJlTybR2uCKmlCTJOYw_DdP0BtGzWoqhhApve81NGkQadvQy1J1DydG4Jc5qsIfwej0KxDCQz3ScKsk0Sp4Uz_tEkZkhPJ91BhRSEUupAZG684lebEb8U0ZtrW7qkQe9gUFzQXyhQ6bgM_hSQPpdz7RcVdaZLUsFRy3ElMfI-RQNz07TPs_IPSKxiH-jyEtMVhRcdGvn22P2DEVXMq2-EQ"/>
+<div class="absolute inset-0 hero-overlay"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-4 text-center">
+<h1 class="text-5xl md:text-9xl font-black uppercase tracking-tighter mb-8 leading-[0.9]">
+        Entrená más fuerte <br/>en <span class="text-brand-red italic">X-Fit</span>
+</h1>
+<p class="max-w-xl mx-auto text-base md:text-xl text-gray-300 mb-12 font-medium opacity-80">
+        Gimnasio de musculación con equipamiento profesional y un ambiente pensado para entrenar al máximo nivel de exigencia.
+      </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+<a class="w-full sm:w-auto px-8 py-4 bg-brand-red rounded-custom font-black uppercase tracking-wider red-glow hover:scale-105 transition-transform" href="#planes">
+          Empezar hoy
+        </a>
+<a class="w-full sm:w-auto px-8 py-4 border-2 border-brand-red text-brand-red rounded-custom font-black uppercase tracking-wider hover:bg-brand-red/10 transition-colors" href="#galeria">
+          Ver el gimnasio
+        </a>
+</div>
+<!-- Indicators -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 border-t border-white/10 pt-10">
+<div class="flex flex-col">
+<span class="text-3xl font-black text-brand-red">+300</span>
+<span class="text-xs uppercase tracking-widest text-gray-400">Socios Activos</span>
+</div>
+<div class="flex flex-col">
+<span class="text-3xl font-black text-brand-red">+40</span>
+<span class="text-xs uppercase tracking-widest text-gray-400">Máquinas Pro</span>
+</div>
+<div class="flex flex-col">
+<span class="text-3xl font-black text-brand-red">Pro</span>
+<span class="text-xs uppercase tracking-widest text-gray-400">Entrenadores</span>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Hero Section -->
+<!-- BEGIN: About Section -->
+<section class="py-24 bg-brand-black" data-purpose="about">
+<div class="max-w-4xl mx-auto px-4 text-center">
+<h2 class="text-brand-red text-sm font-bold tracking-[0.3em] uppercase mb-4 tracking-tight">Filosofía X-Fit</h2>
+<h3 class="text-4xl md:text-5xl font-black uppercase mb-8 leading-tight tracking-tight">Un gimnasio hecho para los que entrenan en serio</h3>
+<p class="text-gray-400 text-lg leading-relaxed">
+        No somos solo un espacio con pesas. En X-Fit fomentamos la cultura del esfuerzo, la disciplina y la superación constante. Aquí no hay excusas, solo resultados. Nuestro ambiente está diseñado para eliminar distracciones y enfocarte en tu fuerza.
+      </p>
+</div>
+</section>
+<!-- END: About Section -->
+<!-- BEGIN: Benefits -->
+<section class="py-24 bg-brand-dark" data-purpose="benefits">
+<div class="max-w-7xl mx-auto px-4">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Benefit Card 1 -->
+<div class="p-8 bg-brand-black border border-white/5 rounded-custom transition-all card-hover">
+<div class="w-12 h-12 bg-brand-red/20 rounded-full flex items-center justify-center mb-6">
+<svg class="w-6 h-6 text-brand-red" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<h4 class="text-xl font-bold uppercase mb-3 tracking-tight">Equipamiento Pro</h4>
+<p class="text-gray-400 text-sm">Máquinas de última generación y peso libre para cada grupo muscular.</p>
+</div>
+<!-- Benefit Card 2 -->
+<div class="p-8 bg-brand-black border border-white/5 rounded-custom transition-all card-hover">
+<div class="w-12 h-12 bg-brand-red/20 rounded-full flex items-center justify-center mb-6">
+<svg class="w-6 h-6 text-brand-red" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<h4 class="text-xl font-bold uppercase mb-3 tracking-tight">Entrenadores</h4>
+<p class="text-gray-400 text-sm">Staff capacitado para corregir tu técnica y maximizar tu rendimiento.</p>
+</div>
+<!-- Benefit Card 3 -->
+<div class="p-8 bg-brand-black border border-white/5 rounded-custom transition-all card-hover">
+<div class="w-12 h-12 bg-brand-red/20 rounded-full flex items-center justify-center mb-6">
+<svg class="w-6 h-6 text-brand-red" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<h4 class="text-xl font-bold uppercase mb-3 tracking-tight">Motivación</h4>
+<p class="text-gray-400 text-sm">Un ambiente intenso donde todos compartimos el mismo objetivo de fuerza.</p>
+</div>
+<!-- Benefit Card 4 -->
+<div class="p-8 bg-brand-black border border-white/5 rounded-custom transition-all card-hover">
+<div class="w-12 h-12 bg-brand-red/20 rounded-full flex items-center justify-center mb-6">
+<svg class="w-6 h-6 text-brand-red" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<h4 class="text-xl font-bold uppercase mb-3 tracking-tight">Amplios Horarios</h4>
+<p class="text-gray-400 text-sm">Abierto desde temprano para que el tiempo no sea una limitación.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Benefits -->
+<!-- BEGIN: Services -->
+<section class="py-24 bg-brand-black" data-purpose="services" id="servicios">
+<div class="max-w-7xl mx-auto px-4 text-center">
+<h2 class="text-4xl font-black uppercase mb-16 tracking-tight">Nuestros Servicios</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="group">
+<div class="aspect-square overflow-hidden rounded-custom mb-6">
+<img alt="Musculación" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_ZSCBRn4Grt3Zvflk9sXKS3BjSS1hjkin9RewCegjWoTM8x7QPBuUmoOspwAj7ZlZv53nooP0sxHLDEso2ZpzENtVkBW4KTGpWOSwzgweqtSI4_vy1w0sRB8XnLfvkG4QijZyAoVx0yamKqOW7VJd2ODKgOSlD6ywYrS-R990TfHI0INmFSQm1_Roy8DBbJzVAc5jdwICP0A1oObTwFPLLKcXK5SsN3REU4C18ckzdFXhQ4mSY2Lm28TIatYkChzrM0261_cCJQ"/>
+</div>
+<h5 class="text-2xl font-bold uppercase mb-2 tracking-tight">Musculación</h5>
+<p class="text-gray-400 italic">Entrenamiento puro de fuerza y estética.</p>
+</div>
+<div class="group">
+<div class="aspect-square overflow-hidden rounded-custom mb-6">
+<img alt="Rutinas" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbH_I0KHkEWuvv2_MZwTmroXIgKGp2fnpWWCiBkla3lbhWQCmXE8Pb0VMblt0W8GnrnGRxi7-bUg5rIjCN4qn6ft4OnEHdhLAGIGYXPq_mZK1dkXYv4AzekhZvd4FWe-ISFS-utRbhbMgl8cvFyS7P6G3pOOL8i3UkM0C4tW9ORKpyOYRFM98L8SbQ4dtxu0NmFL0lSpe-xirduBRmFDspjb1ea_3MGbCMfvYm6bRlVaqbv-THhHd_KXXVkkmeiXn14nHGB5aGiQ"/>
+</div>
+<h5 class="text-2xl font-bold uppercase mb-2 tracking-tight">Rutinas Personalizadas</h5>
+<p class="text-gray-400 italic">Planes adaptados a tus objetivos específicos.</p>
+</div>
+<div class="group">
+<div class="aspect-square overflow-hidden rounded-custom mb-6">
+<img alt="Asesoramiento" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuClcjUXBY6cH0sx7XPI-BQAv4FR_wyP1G7PXQV7dzqxmsR8wso1GYsF0Pn8zvc4CZI5jG3jql1IyHB1VWfO3j5s6rSJVeqE9-aRWHV7O-hsxXuc6154UPzmcaI-hjBvWxT98r5KEgEzX25krkEwhUPIRjRwBqryK9lTmS4PnO135Gj5JEqPLGPiwu_-_GR33OAq7NijkPZROjK5bH-khzq1iolRk9nV09wXMGiW3xkQ6Z1U9HSVtIdUw3D4qmjEEp1lIM8-h9n-Dg"/>
+</div>
+<h5 class="text-2xl font-bold uppercase mb-2 tracking-tight">Asesoramiento</h5>
+<p class="text-gray-400 italic">Seguimiento constante de tu evolución física.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Services -->
+<!-- BEGIN: Trainers Grid -->
+<section class="py-24 bg-brand-dark" data-purpose="trainers" id="entrenadores">
+<div class="max-w-7xl mx-auto px-4">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12">
+<h2 class="text-4xl font-black uppercase tracking-tight">Staff Profesional</h2>
+<span class="text-brand-red font-bold uppercase tracking-widest text-sm">Expertos en fuerza</span>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Trainer 1 -->
+<div class="bg-brand-black p-4 rounded-custom border border-white/5 hover:border-brand-red transition-all group">
+<div class="h-80 overflow-hidden rounded mb-4">
+<img alt="Trainer" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAS13oH2LxCuAjB1v5y2rpybWy-xgOG5lIR01uv6AHjXzZvEwGQo4XtXvKcn5jhhKFJLDwhpXEkQvbpu0uBSFTPDgdaCjF1MnZOaFsJGcDaSZj1PAqeT6LwArcs-4kP61siu8v9IEapxjwUEQmzDr6KU2TJLesWAjZ7h2plAYLWoj3y1f6TQ5lDz1R9OWDCrO2_y3a63dpsT9wKnpULoDKWXYPcthQZmRS1IzCQU7nLAlyqJKycM-yZiY83STwc9DcykE_pGowl0w"/>
+</div>
+<h6 class="text-xl font-bold uppercase tracking-tight">Ricardo Gómez</h6>
+<p class="text-brand-red text-sm font-bold">Powerlifting Coach</p>
+</div>
+<!-- Trainer 2 -->
+<div class="bg-brand-black p-4 rounded-custom border border-white/5 hover:border-brand-red transition-all group">
+<div class="h-80 overflow-hidden rounded mb-4">
+<img alt="Trainer" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDt5q0Z6Esf4tMXBWWeAizVaGadlg3qK7XmoZjPhZXVUFTFaSfb-auvwcxXgfjnwQH8ZyTY__sygpEdr2i_LJCnONelnatVJqtFeXgFJERvepulDp8L_ZN6a4WQ_vKohA2KpEhPPawtfJ2zzDBMu1_VhD9uIIV-MRvI7NyAD1hZwZZxz1HaVEjwIIgnmyPe93O-m-UPwlAXeUI3uEkLOsFhmNPuePb1irzvOt75k-3SoVmpDKUrTv6gCaTbHwJiMUHBvpbIdEpMiQ"/>
+</div>
+<h6 class="text-xl font-bold uppercase tracking-tight">Marta Soler</h6>
+<p class="text-brand-red text-sm font-bold">Bodybuilding Pro</p>
+</div>
+<!-- Trainer 3 -->
+<div class="bg-brand-black p-4 rounded-custom border border-white/5 hover:border-brand-red transition-all group">
+<div class="h-80 overflow-hidden rounded mb-4">
+<img alt="Trainer" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIwXT4jcklzpVEY3R38sL8UAE84kqXEOPrh7mMZxdy7NjdKcC6dsQHh_y9PVK_ZNL3MV3VNu2OEM1BLHn8UlOugiTAgPBQcfHF2xviY3l3xB6ZOICFeXfMQLrL9Sv3u9-yqwQsydX8iT5xyW3bYVCvJI57SqDSg2kV_ya7ncOH-Hj0xsuFWQqbffD05xJ7y-laGBc3CfI0gQQ4nm2o5Zs8fIP8MTxTBR6EbCohI35hx8hmf-oNhacuOjj-BqZK4Lvi209bhPbGSA"/>
+</div>
+<h6 class="text-xl font-bold uppercase tracking-tight">Carlos Ruiz</h6>
+<p class="text-brand-red text-sm font-bold">Hipertrofia &amp; Nutrición</p>
+</div>
+<!-- Trainer 4 -->
+<div class="bg-brand-black p-4 rounded-custom border border-white/5 hover:border-brand-red transition-all group">
+<div class="h-80 overflow-hidden rounded mb-4">
+<img alt="Trainer" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtx6WRAgimDhutZsWgs532qsVQW4O2wdHNGB08EHY4mVlIMxssKNQj-2rj28xaVOITk-2ck2ySGDsE1L2vZi-oBhBqbPEdl5ClIPQQrqyds6isb3qr6a9bFG0AsyPkbzOh2FaucAAAJ6XnJlq9NfV-wjLU2kgCEo3-Q4zRonAPE9QnqMs8IwTjQXYNRrCgzYYvwxsvz-ojEN_zY00SGKU14GTXCV6rzobB6z-GMs0n9P_k00EqlTVXfnjFeju1FUikRxq4KjGAtA"/>
+</div>
+<h6 class="text-xl font-bold uppercase tracking-tight">Julia Benítez</h6>
+<p class="text-brand-red text-sm font-bold">Fuerza Funcional</p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Trainers Grid -->
+<!-- BEGIN: Plans Section -->
+<section class="py-24 bg-brand-black" data-purpose="pricing" id="planes">
+<div class="max-w-5xl mx-auto px-4">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-black uppercase mb-4 text-gradient tracking-tight">Elegí tu plan</h2>
+<p class="text-gray-400">Sin contratos ocultos. Sin vueltas.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Monthly Plan -->
+<div class="relative p-10 bg-brand-dark border border-white/10 rounded-custom hover:border-brand-red transition-all">
+<h3 class="text-2xl font-bold uppercase mb-4 tracking-tight">Plan Mensual</h3>
+<div class="flex items-baseline mb-8">
+<span class="text-4xl font-black text-brand-red">$</span>
+<span class="text-6xl font-black ml-1">12.500</span>
+<span class="text-gray-500 ml-2">/mes</span>
+</div>
+<ul class="space-y-4 mb-10 text-gray-300">
+<li class="flex items-center"><svg class="w-5 h-5 text-brand-red mr-2" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path></svg> Acceso libre Musculación</li>
+<li class="flex items-center"><svg class="w-5 h-5 text-brand-red mr-2" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path></svg> Rutina de inicio</li>
+<li class="flex items-center"><svg class="w-5 h-5 text-brand-red mr-2" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path></svg> Uso de lockers y duchas</li>
+</ul>
+<button class="w-full py-4 border-2 border-brand-red font-bold uppercase tracking-widest hover:bg-brand-red transition-all">Seleccionar</button>
+</div>
+<!-- Trimestral Plan -->
+<div class="relative p-10 bg-brand-dark border-2 border-brand-red rounded-custom red-glow">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-brand-red text-white text-[10px] font-black uppercase px-4 py-1 rounded">Más Elegido</div>
+<h3 class="text-2xl font-bold uppercase mb-4 tracking-tight">Plan Trimestral</h3>
+<div class="flex items-baseline mb-8">
+<span class="text-4xl font-black text-brand-red">$</span>
+<span class="text-6xl font-black ml-1">32.000</span>
+<span class="text-gray-500 ml-2">/trim</span>
+</div>
+<ul class="space-y-4 mb-10 text-gray-300">
+<li class="flex items-center"><svg class="w-5 h-5 text-brand-red mr-2" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path></svg> Todo lo del plan mensual</li>
+<li class="flex items-center"><svg class="w-5 h-5 text-brand-red mr-2" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path></svg> 15% Descuento total</li>
+<li class="flex items-center"><svg class="w-5 h-5 text-brand-red mr-2" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" fill-rule="evenodd"></path></svg> Re-evaluación mensual</li>
+</ul>
+<button class="w-full py-4 bg-brand-red font-bold uppercase tracking-widest hover:bg-red-700 transition-all">Seleccionar</button>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Plans Section -->
+<!-- BEGIN: Testimonials -->
+<section class="py-24 bg-brand-dark overflow-hidden" data-purpose="testimonials">
+<div class="max-w-7xl mx-auto px-4">
+<h2 class="text-4xl font-black uppercase text-center mb-16 tracking-tight">Lo que dicen nuestros socios</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Review 1 -->
+<div class="p-8 bg-brand-black border border-white/5 rounded-custom italic">
+<div class="flex text-brand-red mb-4">★★★★★</div>
+<p class="text-gray-300 mb-6">"El mejor gimnasio para entrenar pesado. Las máquinas están siempre impecables y el ambiente te obliga a dar el máximo."</p>
+<p class="text-sm font-bold uppercase">— Juan Pérez</p>
+</div>
+<!-- Review 2 -->
+<div class="p-8 bg-brand-black border border-white/5 rounded-custom italic">
+<div class="flex text-brand-red mb-4">★★★★★</div>
+<p class="text-gray-300 mb-6">"Staff super profesional. Me armaron una rutina de fuerza que me cambió el cuerpo en 3 meses."</p>
+<p class="text-sm font-bold uppercase">— Romina Lopez</p>
+</div>
+<!-- Review 3 -->
+<div class="p-8 bg-brand-black border border-white/5 rounded-custom italic">
+<div class="flex text-brand-red mb-4">★★★★★</div>
+<p class="text-gray-300 mb-6">"Excelente limpieza y máquinas de primera. Los horarios son muy cómodos para los que trabajamos."</p>
+<p class="text-sm font-bold uppercase">— Lucas García</p>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Testimonials -->
+<!-- BEGIN: Location & Hours -->
+<section class="py-24 bg-brand-black" data-purpose="location-hours" id="ubicacion">
+<div class="max-w-7xl mx-auto px-4">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="text-4xl font-black uppercase mb-8 tracking-tight">Dónde estamos</h2>
+<div class="space-y-8">
+<div class="flex items-start">
+<div class="text-brand-red mr-4">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div>
+<h7 class="block font-bold uppercase mb-1">Dirección</h7>
+<p class="text-gray-400">Av. Central 1234, Barrio Norte, Buenos Aires</p>
+</div>
+</div>
+<div class="flex items-start">
+<div class="text-brand-red mr-4">
+<svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<div>
+<h7 class="block font-bold uppercase mb-1">Horarios</h7>
+<p class="text-gray-400">Lun - Vie: 07:00 — 22:00</p>
+<p class="text-gray-400">Sáb: 09:00 — 14:00</p>
+</div>
+</div>
+</div>
+<div class="mt-10">
+<a class="inline-flex items-center px-6 py-3 border-2 border-white/20 rounded-custom font-bold uppercase hover:bg-white hover:text-black transition-all" href="#">
+              Ver en Google Maps
+            </a>
+</div>
+</div>
+<div class="h-96 bg-brand-dark rounded-custom overflow-hidden border border-white/10 grayscale contrast-125 opacity-80">
+<!-- Placeholder Map -->
+<img alt="Map View" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMzUt__YmAznqFbL_XSl0SA1dpKg6KtftL5v5eXYbw2xXLTPVozJl9_Qm4C0XsznGrRWU1UamQGOr3cIMAoly3rqJDDNNjnf_B1PaQYsnZL5Rb1Yqks9omp7uLeTCRkkohhoSi9VFiIAcWb2R9lTvvEITTmU2F6YfyPcoEvcQIfpJOBt_Dg5CyJg1uZ2hmZFnS6iz14JNqNPUolZ0IyAg9KaosLjiagBEzbUEEkV3rZxcb1itOji4_4hQrRi3nN76F1cMaktzLAw"/>
+</div>
+</div>
+</div>
+</section>
+<!-- END: Location & Hours -->
+<!-- BEGIN: Final CTA -->
+<section class="py-24 bg-brand-red relative overflow-hidden" data-purpose="final-cta">
+<div class="absolute inset-0 opacity-10 flex items-center justify-center">
+<span class="text-[20rem] font-black uppercase tracking-tighter select-none">X-FIT</span>
+</div>
+<div class="relative z-10 max-w-4xl mx-auto px-4 text-center">
+<h2 class="text-5xl md:text-7xl font-black uppercase mb-8 leading-tight tracking-tight">Empezá hoy tu cambio</h2>
+<p class="text-xl mb-12 font-bold opacity-90">Consultanos por WhatsApp y recibí un pase diario gratuito.</p>
+<a class="inline-flex items-center gap-3 px-12 py-5 bg-white text-brand-red rounded-custom font-black uppercase text-xl shadow-2xl hover:scale-105 transition-transform" href="https://wa.me/yournumber">
+<svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg>
+        WhatsApp
+      </a>
+</div>
+</section>
+<!-- END: Final CTA -->
+<!-- BEGIN: Footer -->
+<footer class="py-12 bg-brand-black border-t border-white/5 text-center" data-purpose="footer">
+<div class="max-w-7xl mx-auto px-4">
+<div class="mb-8">
+<span class="text-2xl font-black italic tracking-tighter"><span class="text-brand-red">X</span>-FIT</span>
+</div>
+<div class="flex justify-center space-x-6 mb-8">
+<a class="text-gray-500 hover:text-white transition-colors" href="#">Instagram</a>
+<a class="text-gray-500 hover:text-white transition-colors" href="#">Facebook</a>
+<a class="text-gray-500 hover:text-white transition-colors" href="#">YouTube</a>
+</div>
+<p class="text-gray-600 text-xs uppercase tracking-widest">© 2024 X-FIT Gym. Todos los derechos reservados.</p>
+</div>
+</footer>
+<!-- END: Footer -->
+</body></html>

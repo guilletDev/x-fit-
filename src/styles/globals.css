@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-black: #0B0B0B;
+  --color-brand-dark: #121212;
+  --color-brand-red: #E10600;
+  --font-sans: var(--font-space-grotesk), sans-serif;
+  --radius-custom: 4px;
+}
+
+@utility red-glow {
+  box-shadow: 0 0 25px rgba(225, 6, 0, 0.4);
+}
+
+@utility red-glow-hover {
+  &:hover {
+    box-shadow: 0 0 35px rgba(225, 6, 0, 0.6);
+    transform: scale(1.02);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+@utility text-gradient {
+  background: linear-gradient(180deg, #FFFFFF 30%, #E10600 150%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@utility hero-overlay {
+  background: linear-gradient(180deg, rgba(11, 11, 11, 0.4) 0%, #0B0B0B 100%);
+}
+
+@utility card-hover {
+  transition: all 0.3s ease;
+  &:hover {
+    transform: translateY(-8px);
+    border-color: #E10600;
+    background-color: rgba(30, 30, 30, 0.8);
+  }
+}

@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#a5ff14",
+                        "background-light": "#f7f8f5",
+                        "background-dark": "#0A0A0A",
+                        "surface-dark": "#1A1A1A",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .neon-glow {
+            box-shadow: 0 0 15px rgba(165, 255, 20, 0.4);
+        }
+        .neon-glow:hover {
+            box-shadow: 0 0 25px rgba(165, 255, 20, 0.6);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<!-- Header & Hero Section -->
+<div class="relative min-h-screen flex flex-col">
+<header class="fixed top-0 w-full z-50 bg-background-dark/80 backdrop-blur-md border-b border-white/10 px-6 py-4 lg:px-20">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined text-3xl font-bold">fitness_center</span>
+<h2 class="text-xl font-bold tracking-tighter uppercase italic">Lottus Fitness</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#nosotros">Nosotros</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#beneficios">Beneficios</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#planes">Planes</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#contacto">Contacto</a>
+</nav>
+<button class="bg-primary text-background-dark px-6 py-2 rounded font-bold text-sm uppercase tracking-wider neon-glow transition-all">
+                    Empezar hoy
+                </button>
+</div>
+</header>
+<section class="relative flex-1 flex flex-col justify-center pt-20">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/60 to-transparent"></div>
+<div class="h-full w-full bg-cover bg-center" data-alt="Atmospheric dark gym interior with heavy weights" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDmFYtGGlBKy5oRXL46Yv1EBRbTqmDwmgfm4cJaO2qldaPT6muQ0YAU8X7aultNjVuFbfcnsnWZ3bkFDADHYPb-earledLkZ7yQ7Z8gGUlmDyA0o-68ruFtVA4NHS44oCaN-uotop-ENr_BhT_xY1hn5FnyYZvhcp5CJMG6qWHAj_il9SWTaR0Jj5MTE22LTP7Y0Jhw0VUCvHW5xWfFynIR0DUDMH3vH9fp2zYmPfgkJLegbzwBnrb9D0DucM_S1etpSZ6vGq42JVA')"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-20 w-full grid lg:grid-cols-2 gap-12 items-center">
+<div class="space-y-8">
+<div class="inline-block border border-primary/30 px-4 py-1 rounded-full bg-primary/10">
+<span class="text-primary text-xs font-bold uppercase tracking-widest">Premium Bodybuilding Club</span>
+</div>
+<h1 class="text-5xl lg:text-7xl font-bold leading-tight tracking-tighter">
+                        ENTRENÁ EN SERIO EN <span class="text-primary italic">LOTTUS FITNESS</span>
+</h1>
+<p class="text-slate-400 text-lg max-w-lg leading-relaxed">
+                        Gimnasio de musculación con equipamiento profesional de alta gama. Superá tus límites en un entorno diseñado para el rendimiento real.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-background-dark px-8 py-4 rounded font-bold text-md uppercase tracking-widest neon-glow flex items-center gap-2">
+                            Empezar hoy
+                        </button>
+<button class="border border-white/20 hover:border-primary/50 text-white px-8 py-4 rounded font-bold text-md uppercase tracking-widest transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-xl">chat</span>
+                            WhatsApp
+                        </button>
+</div>
+<div class="flex gap-12 pt-8 border-t border-white/10">
+<div>
+<p class="text-3xl font-bold text-white">+300</p>
+<p class="text-xs uppercase tracking-widest text-slate-500">Socios Activos</p>
+</div>
+<div>
+<p class="text-3xl font-bold text-white">+50</p>
+<p class="text-xs uppercase tracking-widest text-slate-500">Máquinas Pro</p>
+</div>
+<div>
+<p class="text-3xl font-bold text-white">24/6</p>
+<p class="text-xs uppercase tracking-widest text-slate-500">Disponibilidad</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- About Section -->
+<section class="py-32 px-6 lg:px-20" id="nosotros">
+<div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20 items-center">
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/20 blur-xl group-hover:bg-primary/30 transition-all rounded-full"></div>
+<img class="relative rounded-xl border border-white/10" data-alt="Professional athlete training shoulders in the gym" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCSzLiQ-bqLs9dcF464GjjADPas4zRXirvaHtJkCUE1RoKcNhoCPrjz-AQjiWGHqixOuNWqp8BbyDtL4PQBIM7gpZ3ofPT722Yuk0QjhtXKTBlXLR80Lbn-jZ2EXdJT3ud6IpQ90UnAuwZHtsAWWnMWdneWYzyLJQfm3LmBEsvEocRSaN-IhZpUS7_fjJcJ6TqHbSsokzpfkva-v0X9AYkyQO0wrsynvE4IKHYNvLYtyLqEWulUl-r-YHd2bSkUjz9JvrAz_3zUqY"/>
+</div>
+<div class="space-y-6">
+<h2 class="text-4xl font-bold tracking-tight">UN GIMNASIO PENSADO PARA <br/><span class="text-primary italic">ENTRENAR DE VERDAD</span></h2>
+<div class="w-20 h-1 bg-primary"></div>
+<p class="text-slate-400 text-lg leading-relaxed">
+                    En Lottus Fitness, la disciplina y el progreso son nuestra base. Creamos un entorno diseñado exclusivamente para quienes buscan resultados reales en musculación. No somos un gimnasio convencional; somos un centro de alto rendimiento donde cada detalle está optimizado para tu crecimiento físico.
+                </p>
+<ul class="space-y-4 pt-4">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span>Cultura de esfuerzo y superación</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span>Comunidad enfocada en resultados</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+<span>Sin distracciones, solo hierro</span>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Benefits Section -->
+<section class="py-32 bg-surface-dark px-6 lg:px-20" id="beneficios">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="text-4xl font-bold mb-4 uppercase tracking-tighter">Beneficios Exclusivos</h2>
+<p class="text-slate-400">Por qué los mejores eligen entrenar con nosotros</p>
+</div>
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="p-8 bg-background-dark border border-white/5 rounded-xl hover:border-primary/40 transition-all group">
+<span class="material-symbols-outlined text-4xl text-primary mb-6 block group-hover:scale-110 transition-transform">fitness_center</span>
+<h3 class="text-xl font-bold mb-4 uppercase">Equipamiento Pro</h3>
+<p class="text-slate-400 text-sm leading-relaxed">Máquinas de última generación diseñadas para la máxima biomecánica.</p>
+</div>
+<div class="p-8 bg-background-dark border border-white/5 rounded-xl hover:border-primary/40 transition-all group">
+<span class="material-symbols-outlined text-4xl text-primary mb-6 block group-hover:scale-110 transition-transform">sports_gymnastics</span>
+<h3 class="text-xl font-bold mb-4 uppercase">Entrenadores</h3>
+<p class="text-slate-400 text-sm leading-relaxed">Profesionales certificados enfocados en tu técnica y seguridad.</p>
+</div>
+<div class="p-8 bg-background-dark border border-white/5 rounded-xl hover:border-primary/40 transition-all group">
+<span class="material-symbols-outlined text-4xl text-primary mb-6 block group-hover:scale-110 transition-transform">bolt</span>
+<h3 class="text-xl font-bold mb-4 uppercase">Motivación</h3>
+<p class="text-slate-400 text-sm leading-relaxed">Un ambiente diseñado para inspirarte a superar tus marcas personales.</p>
+</div>
+<div class="p-8 bg-background-dark border border-white/5 rounded-xl hover:border-primary/40 transition-all group">
+<span class="material-symbols-outlined text-4xl text-primary mb-6 block group-hover:scale-110 transition-transform">schedule</span>
+<h3 class="text-xl font-bold mb-4 uppercase">Horarios Amplios</h3>
+<p class="text-slate-400 text-sm leading-relaxed">Abierto desde temprano hasta tarde para adaptarse a tu ritmo.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-32 px-6 lg:px-20 overflow-hidden">
+<div class="max-w-7xl mx-auto">
+<h2 class="text-4xl font-bold mb-12 uppercase italic tracking-tighter">Nuestras Instalaciones</h2>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-4 h-[600px]">
+<div class="bg-cover bg-center rounded-lg col-span-2 row-span-2 border border-white/10" data-alt="Wide shot of organized dumbbell racks" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCcupDqgXAC5R48PtD0lXxFFuHDVahZPhlMXKfKxODHvAjaH5E7Wxf75QUFooRwyUqf50D7d4xsMGOL0J2V6V8Ow-yMk_87_l6bKGIOmOaEOwtInzkz5H2anv90xKek2PyvDVFQ2p8pDLdhxIPBnuOjZyRre4OGpSiHLwXCvoZc-D7CEdg5xbtBPkx0fhKyWO0y25rJ1wTWgyKDFsrzqm1rBOMR3zyJMoZ5Wl4zWE2_ieSjg683p44EbnDIeZAu67wiPu3rZDuNQE8')"></div>
+<div class="bg-cover bg-center rounded-lg border border-white/10" data-alt="Modern high-end chest press machine" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBYXXNUXjl5iVkY7RraPrY7GSSPKdvmtEOyTcFwa5yTg4hBY1CU5QufpDJr02nk2Gv1OEqq2RiknvEcxmMdLWNleMFC2FiVKftQ4vw1_6A0Lg60ASLZsb-zVRQFNiuWqOAVqELN_UxtYV857CAcBJrgWP-rCg3XgIlIcqVi_LGhrcWdVPdDpXTmZcsW2fGsIwr13FfQim6MujzapTGX9uUk3ZYfNHjY0Zs4dBxyJLNTSjxpoK4t5KAHzPwNGbwp9CPzUVAl0wHc1IU')"></div>
+<div class="bg-cover bg-center rounded-lg border border-white/10" data-alt="Leg press area in a dark gym setting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB94o3y5SZ78cVLAJXRLZVOevLNHjSR9ryspbZYb12COMovHKfiDrXQlB7156NxkVkqF8rkpn7VLsrNw8twAuJSqrZxD8o1R1f6PjOnNtlqhYqhdRa5-avTot0rW5L4HrYCnh0O1hy9B7k-cP8wsn3BGg8p50aUMKLgLXNcRmLEgBzYE0WwMyE4vXEAwhg89Kgnhl_a-_0J1Z6FHje9mL-nnM8uP3i-yl7QBuhZJqQ1JTwgiYJcDptnhhzMZcZAlKwtj2j_YqAU1YY')"></div>
+<div class="bg-cover bg-center rounded-lg col-span-2 border border-white/10" data-alt="Close up of olympic weight plates" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDZOmA9atDltQx4vBqjsP1C0smpdnjbHCMThrC7nftGt95lZQ0sqi2O_QpOQb6auEHQE6s0qjJQF-1O4k7xgivYMMHUSfi-M_hvYrxy-moQezH4E3-IRxIFp8aSv_FvvcjEf3tp_dtFZx8QOivZo657dxThCTRknvCbXlU7-Q-O3sf5goqQQYIG9vsqK7r4-BF_bFqoc8VrcnxcUe0b8L8N1RJXuSxDvhVhvnLijo7u5y7H7q7cGPaNgmvABEIgwNCPsWtmEb2JD1w')"></div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-32 bg-primary/5 px-6 lg:px-20">
+<div class="max-w-7xl mx-auto flex flex-col items-center">
+<h2 class="text-3xl font-bold mb-16 uppercase tracking-widest text-center">Nuestros Servicios</h2>
+<div class="grid md:grid-cols-3 gap-12 w-full">
+<div class="text-center space-y-4">
+<div class="size-20 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-primary text-4xl">fitness_center</span>
+</div>
+<h3 class="text-2xl font-bold">Musculación</h3>
+<p class="text-slate-400">Acceso total a nuestra zona de pesas libres y máquinas convergentes.</p>
+</div>
+<div class="text-center space-y-4">
+<div class="size-20 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-primary text-4xl">assignment</span>
+</div>
+<h3 class="text-2xl font-bold">Rutinas</h3>
+<p class="text-slate-400">Planes personalizados según tus objetivos: hipertrofia, fuerza o definición.</p>
+</div>
+<div class="text-center space-y-4">
+<div class="size-20 bg-primary/20 rounded-full flex items-center justify-center mx-auto mb-6">
+<span class="material-symbols-outlined text-primary text-4xl">support_agent</span>
+</div>
+<h3 class="text-2xl font-bold">Asesoramiento</h3>
+<p class="text-slate-400">Seguimiento mensual para asegurar que estás progresando correctamente.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Plans Section -->
+<section class="py-32 px-6 lg:px-20" id="planes">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-20">
+<h2 class="text-4xl font-bold mb-4 uppercase tracking-tighter">Nuestros Planes</h2>
+<div class="w-24 h-1 bg-primary mx-auto"></div>
+</div>
+<div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+<div class="p-10 rounded-2xl bg-surface-dark border border-white/10 hover:border-primary transition-colors flex flex-col">
+<h3 class="text-xl font-bold uppercase tracking-widest text-slate-400 mb-2">Plan Mensual</h3>
+<div class="flex items-baseline gap-1 mb-8">
+<span class="text-4xl font-bold">$15.000</span>
+<span class="text-slate-500">/mes</span>
+</div>
+<ul class="space-y-4 mb-12 flex-1">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">done</span>
+<span>Acceso ilimitado</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">done</span>
+<span>Rutina inicial de regalo</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">done</span>
+<span>Uso de lockers y duchas</span>
+</li>
+</ul>
+<button class="w-full bg-white text-background-dark py-4 rounded font-bold uppercase tracking-widest hover:bg-primary transition-colors">Seleccionar Plan</button>
+</div>
+<div class="p-10 rounded-2xl bg-surface-dark border-2 border-primary relative flex flex-col">
+<div class="absolute -top-4 right-8 bg-primary text-background-dark px-4 py-1 rounded-full text-xs font-black uppercase tracking-tighter">Más Popular</div>
+<h3 class="text-xl font-bold uppercase tracking-widest text-primary mb-2">Plan Trimestral</h3>
+<div class="flex items-baseline gap-1 mb-8">
+<span class="text-4xl font-bold">$39.000</span>
+<span class="text-slate-500">/total</span>
+</div>
+<ul class="space-y-4 mb-12 flex-1">
+<li class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined text-sm">done</span>
+<span class="font-bold">Ahorrás un 15%</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">done</span>
+<span>Acceso ilimitado</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">done</span>
+<span>Evaluación corporal mensual</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-sm">done</span>
+<span>Rutina personalizada premium</span>
+</li>
+</ul>
+<button class="w-full bg-primary text-background-dark py-4 rounded font-bold uppercase tracking-widest neon-glow">Seleccionar Plan</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-32 bg-surface-dark/50 px-6 lg:px-20">
+<div class="max-w-7xl mx-auto">
+<h2 class="text-4xl font-bold mb-16 text-center italic tracking-tighter">OPINIÓN DE NUESTROS SOCIOS</h2>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="p-8 bg-background-dark rounded-xl border border-white/5 italic">
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-slate-300 mb-6">"El mejor gimnasio para los que realmente queremos entrenar musculación. Las máquinas son de otro nivel y el ambiente es súper profesional."</p>
+<p class="font-bold text-white not-italic">— Carlos R.</p>
+</div>
+<div class="p-8 bg-background-dark rounded-xl border border-white/5 italic">
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-slate-300 mb-6">"Buscaba un lugar sin tanto ruido comercial y con buena técnica. Los profes saben un montón y te corrigen siempre. Muy conforme."</p>
+<p class="font-bold text-white not-italic">— Julieta M.</p>
+</div>
+<div class="p-8 bg-background-dark rounded-xl border border-white/5 italic">
+<div class="flex text-primary mb-4">
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+<p class="text-slate-300 mb-6">"Excelente comunidad. No solo es ir a levantar peso, es el ambiente motivador que se genera. Equipamiento 10/10."</p>
+<p class="font-bold text-white not-italic">— Marcos P.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Schedules & Location Section -->
+<section class="py-32 px-6 lg:px-20" id="contacto">
+<div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-20">
+<div class="space-y-12">
+<div>
+<h2 class="text-4xl font-bold mb-8 uppercase tracking-tighter">Horarios de <span class="text-primary italic">Entrenamiento</span></h2>
+<div class="space-y-4 border-l-2 border-primary pl-8">
+<div>
+<p class="text-slate-400 text-sm uppercase font-bold tracking-widest">Lunes a Viernes</p>
+<p class="text-2xl font-bold">07:00 — 22:00 HS</p>
+</div>
+<div>
+<p class="text-slate-400 text-sm uppercase font-bold tracking-widest">Sábados</p>
+<p class="text-2xl font-bold">09:00 — 14:00 HS</p>
+</div>
+<div>
+<p class="text-slate-400 text-sm uppercase font-bold tracking-widest text-red-500">Domingos</p>
+<p class="text-2xl font-bold opacity-50">CERRADO</p>
+</div>
+</div>
+</div>
+<div>
+<h3 class="text-2xl font-bold mb-4">Ubicación</h3>
+<p class="text-slate-400 mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">location_on</span>
+                        Av. Principal 1234, Centro - Buenos Aires
+                    </p>
+<div class="flex gap-4">
+<button class="flex items-center gap-2 border border-white/20 hover:border-primary px-6 py-3 rounded transition-all">
+<span class="material-symbols-outlined">map</span>
+                            Google Maps
+                        </button>
+<button class="flex items-center gap-2 border border-white/20 hover:border-primary px-6 py-3 rounded transition-all">
+<span class="material-symbols-outlined">chat</span>
+                            WhatsApp
+                        </button>
+</div>
+</div>
+</div>
+<div class="bg-surface-dark rounded-2xl overflow-hidden border border-white/10 h-[400px] relative">
+<div class="absolute inset-0 grayscale opacity-70">
+<img class="w-full h-full object-cover" data-alt="Stylized map showing gym location" data-location="Buenos Aires" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDr_c3UGQRktLkDUaUbpWbRqqR3x64-_GRxTtailuACPwGwPgHlSlFLtH5wvhKmoYlti7WM_xk3ebNeWE7ZCKKuJPQ4cmisnD6RZMfDXFjCCjuBTW3UMBcyMXsuooSB-Dnm-Ib6AuaqgZx0Zn1DwtlFNXQy7UhrgZ2qJPaUZdbP-m7oE_EtTSJtZjSRqMkw3TYuXGhR9eew__ZdO5-TnQg07GW3xjMxKCs1uLy8V_1dLyPSZM5PrDjGiM8GlEaF1rxbXHP1DBBFvyU"/>
+</div>
+<div class="absolute inset-0 bg-background-dark/40 flex items-center justify-center">
+<div class="size-12 bg-primary rounded-full animate-pulse flex items-center justify-center shadow-[0_0_20px_#a5ff14]">
+<span class="material-symbols-outlined text-background-dark font-bold">fitness_center</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-24 px-6 lg:px-20 relative overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-primary/20 mix-blend-multiply"></div>
+<img class="w-full h-full object-cover grayscale opacity-30" data-alt="High contrast black and white gym equipment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVTnfZVAjs_6VgT_TuUPFb28rXesOFlzmEVHc08VSgZV9tVW3T0XtPNBDwoDfKCBYl7VokNFBC2oc-qVQj62W2bEsKWiWCZVx7YB3aZYTiwGRP3zwycMJktNeksbMjOWqZkVEFRY8mkvYo4w87LuHJE7_Ekop6fyYIGcHgij8tUF8GOdhAbYSOkk5VhcMqaAIpUeRhn9ZTRBsvFfpQ630yvP2_smyYJXyFfeJ12cqFjt3hlQZFEyCI2N2Jh0TXLyv_jyKbJmMW32s"/>
+</div>
+<div class="relative z-10 max-w-4xl mx-auto text-center space-y-8">
+<h2 class="text-5xl lg:text-7xl font-bold uppercase tracking-tighter italic">Empezá tu cambio hoy</h2>
+<p class="text-xl text-slate-200">No lo pienses más. El mejor momento para empezar fue ayer, el segundo mejor es hoy.</p>
+<button class="bg-primary text-background-dark px-12 py-5 rounded-lg font-black text-xl uppercase tracking-widest neon-glow hover:scale-105 transition-all inline-flex items-center gap-4">
+                Contactar por WhatsApp
+                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</section>
+<!-- Footer -->
+<footer class="py-12 px-6 lg:px-20 bg-background-dark border-t border-white/5">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined text-2xl font-bold">fitness_center</span>
+<h2 class="text-lg font-bold tracking-tighter uppercase italic">Lottus Fitness</h2>
+</div>
+<div class="flex gap-8 text-slate-500 text-sm">
+<a class="hover:text-primary transition-colors" href="#">Privacidad</a>
+<a class="hover:text-primary transition-colors" href="#">Términos</a>
+<a class="hover:text-primary transition-colors" href="#">Cookies</a>
+</div>
+<p class="text-slate-600 text-xs">© 2024 Lottus Fitness. Todos los derechos reservados.</p>
+</div>
+</footer>
+</body></html>
